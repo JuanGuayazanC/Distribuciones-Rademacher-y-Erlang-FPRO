@@ -9,9 +9,9 @@ Presenta el análisis teórico y práctico de dos distribuciones de probabilidad
 ## 👥 Autores
 ANA CAROLINA CABRERA BLANDON  
 
-- GABRIEL ALEJANDRO RODRIGUEZ PULIDO → [gabriel.rodriguez-p@mail.escuelaing.edu.co](mailto:gabriel.rodriguez-p@mail.escuelaing.edu.co)  
-- NICOL SOFIA GUERRA LASSO → [nicol.guerra@mail.escuelaing.edu.co](mailto:nicol.guerra@mail.escuelaing.edu.co)  
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
+- GABRIEL ALEJANDRO RODRIGUEZ PULIDO  
+- NICOL SOFIA GUERRA LASSO  
+- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 
 Fundamentos de probabilidad (MATE FPRO-1)  
 Coordinación Ingeniería Estadística (IEST)  
