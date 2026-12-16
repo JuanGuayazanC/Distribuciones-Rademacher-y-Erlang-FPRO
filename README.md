@@ -14,7 +14,7 @@ ANA CAROLINA CABRERA BLANDON
 - [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
 
 Fundamentos de probabilidad (MATE FPRO-1)  
-Coordinación Ingeniería Estadística  
+Coordinación Ingeniería Estadística (IEST)  
 Ingeniería Estadística  
 Escuela Colombiana de Ingeniería Julio Garavito  
 2025-1  
